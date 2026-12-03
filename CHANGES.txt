@@ -1,6 +1,10 @@
 Version history
 ===============
 
+16.0.1 (2026-12-03):
+
+- fixed: user permissions
+
 16.0 (2026-11-12):
 
 - changed: updated for Elgg 7.1
